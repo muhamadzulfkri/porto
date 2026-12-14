@@ -5,13 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Muhamad Zulfikri | Blogs</title>
 
-    <!-- FIX: Link Google Fonts yang benar untuk Space Grotesk -->
-    <link href="https://googleapis.com" rel="stylesheet" />
+    <!-- Google Fonts: Space Grotesk -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- Menghubungkan ke CSS Lokal Anda agar style Neo-brutalism aktif -->
+    <!-- CSS Lokal & Tailwind CSS CDN -->
     <link rel="stylesheet" href="style.css" />
-
-    <!-- FIX: Link CDN Tailwind Play yang benar untuk cadangan browser -->
     <script src="https://cdn.tailwindcss.com"></script>
 
     <style>
@@ -21,28 +22,28 @@
     </style>
   </head>
   <body class="bg-[#fcfbf9] text-black p-6 md:p-12">
-    <!-- Navigasi / Tombol Kembali Bergaya Neo-brutalism -->
-    <div class="max-w-4xl mx-auto mb-10">
+    <!-- Navigasi / Tombol Kembali -->
+    <nav class="max-w-4xl mx-auto mb-10">
       <a
         href="index.html"
         class="inline-block px-4 py-2 border-2 border-black bg-white font-bold shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[0.5px] hover:translate-y-[0.5px] transition-all text-sm"
       >
         Kembali ke Portofolio
       </a>
-    </div>
+    </nav>
 
     <!-- Kontainer Utama Blog -->
     <main
       class="max-w-4xl mx-auto border-2 border-black bg-white p-6 md:p-8 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
     >
       <!-- Judul Halaman -->
-      <div class="mb-8">
+      <header class="mb-8">
         <h1
           class="inline-block font-bold text-sm tracking-wider px-3 py-1 bg-[#4ade80] border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
         >
           RANGKUMAN MATERI KULIAH CYBERPRENEURSHIP
         </h1>
-      </div>
+      </header>
 
       <!-- Daftar Materi / Artikel -->
       <div class="space-y-6">
@@ -93,7 +94,7 @@
         <article
           class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
         >
-          <h2 class="text-xl font-bold mb-2">Pertemuan 3 : Domain & Hosting</h2>
+          <h2 class="text-xl font-bold mb-2">Pertemuan 3: Domain & Hosting</h2>
           <h3 class="text-base font-bold mb-1 text-gray-800">Domain</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
             Domain adalah nama atau alamat website yang digunakan untuk
@@ -111,7 +112,7 @@
           class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
         >
           <h2 class="text-xl font-bold mb-2">
-            Pertemuan 4 : Membuat content di Blog
+            Pertemuan 4: Membuat content di Blog
           </h2>
           <h3 class="text-base font-bold mb-1 text-gray-800">Konten</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
@@ -130,31 +131,27 @@
         <article
           class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
         >
-          <h2 class="text-xl font-bold mb-2">
-            Pertemuan 5 : Traffic Organik
-          </h2>
-          <h3 class="text-base font-bold mb-1 text-gray-800"></h3>
-          <p class="text-sm text-gray-700 leading-relaxed">
-            Traffic organik atau Organic Traffic adalah jumlah pengunjung yang datang ke sebuah website melalui hasil pencarian mesin pencari seperti Google secara alami atau gratis, tanpa menggunakan iklan berbayar.
-
-Traffic organik biasanya diperoleh ketika seseorang mencari informasi, produk, atau layanan menggunakan kata kunci tertentu di Google. Setelah itu, mereka menemukan website yang sesuai dengan kebutuhan dan mengklik hasil pencarian tersebut.
-
-Contohnya, seseorang mencari kata kunci "keyboard mechanical murah" di Google. Kemudian, website toko kita muncul di hasil pencarian. Ketika orang tersebut mengklik website kita, kunjungan itu disebut sebagai traffic organik.
-          </p>
-        </article>
-
-
-      <!-- MATERI 6 -->
-        <article
-          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
-        >
-          <h2 class="text-xl font-bold mb-2">
-            Pertemuan 6 : Search Engine Optimization (SEO)
-          </h2>
-          <h3 class="text-base font-bold mb-1 text-gray-800"></h3>
-          <p class="text-sm text-gray-700 leading-relaxed">
-            Search Engine Optimization (SEO) adalah sebuah seni atau teknik khusus yang digunakan untuk mengoptimasi sebuah website agar bisa muncul di halaman pertama atau urutan teratas hasil pencarian Google saat orang lain mengetikkan kata kunci tertentu. Tujuan utamanya adalah untuk mendatangkan lebih banyak pengunjung secara alami dan gratis tanpa perlu membayar iklan.
-          </p>
+          <h2 class="text-xl font-bold mb-2">Pertemuan 5: Traffic Organik</h2>
+          <div class="space-y-3 text-sm text-gray-700 leading-relaxed">
+            <p>
+              Traffic organik atau Organic Traffic adalah jumlah pengunjung yang
+              datang ke sebuah website melalui hasil pencarian mesin pencari
+              seperti Google secara alami atau gratis, tanpa menggunakan iklan
+              berbayar.
+            </p>
+            <p>
+              Traffic organik biasanya diperoleh ketika seseorang mencari
+              informasi, produk, atau layanan menggunakan kata kunci tertentu di
+              Google. Setelah itu, mereka menemukan website yang sesuai dengan
+              kebutuhan dan mengklik hasil pencarian tersebut.
+            </p>
+            <p>
+              Contohnya, seseorang mencari kata kunci "keyboard mechanical
+              murah" di Google. Kemudian, website toko kita muncul di hasil
+              pencarian. Ketika orang tersebut mengklik website kita, kunjungan
+              itu disebut sebagai traffic organik.
+            </p>
+          </div>
         </article>
 
         <!-- MATERI 6 -->
@@ -162,25 +159,132 @@ Contohnya, seseorang mencari kata kunci "keyboard mechanical murah" di Google. K
           class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
         >
           <h2 class="text-xl font-bold mb-2">
-            Pertemuan 7 : Pay Per Click (PPC)
+            Pertemuan 6: Search Engine Optimization (SEO)
           </h2>
-          <h3 class="text-base font-bold mb-1 text-gray-800"></h3>
           <p class="text-sm text-gray-700 leading-relaxed">
-            Pay Per Click (PPC) merupakan sistem periklanan online yang memungkinkan pengiklan membayar setiap kali iklannya diklik. Bagi publisher, PPC menjadi salah satu cara mendapatkan penghasilan dengan menampilkan iklan di website. Dalam sistem ini, Ad Network berperan sebagai perantara antara advertiser dan publisher.
+            Search Engine Optimization (SEO) adalah sebuah seni atau teknik
+            khusus yang digunakan untuk mengoptimasi sebuah website agar bisa
+            muncul di halaman pertama atau urutan teratas hasil pencarian Google
+            saat orang lain mengetikkan kata kunci tertentu. Tujuan utamanya
+            adalah untuk mendatangkan lebih banyak pengunjung secara alami dan
+            gratis tanpa perlu membayar iklan.
+          </p>
+        </article>
 
-Salah satu layanan PPC yang banyak digunakan adalah Google AdSense. Google AdSense memungkinkan pemilik website atau channel YouTube memperoleh penghasilan dari iklan yang ditampilkan. Iklan dapat berupa teks, gambar, maupun video yang disesuaikan dengan konten website. Penghasilan diperoleh ketika pengunjung mengklik atau melihat iklan sesuai jenis iklannya.
+        <!-- MATERI 7 -->
+        <article
+          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+        >
+          <h2 class="text-xl font-bold mb-2">
+            Pertemuan 7: Pay Per Click (PPC)
+          </h2>
+          <div class="space-y-3 text-sm text-gray-700 leading-relaxed">
+            <p>
+              Pay Per Click (PPC) merupakan sistem periklanan online yang
+              memungkinkan pengiklan membayar setiap kali iklannya diklik. Bagi
+              publisher, PPC menjadi salah satu cara mendapatkan penghasilan
+              dengan menampilkan iklan di website. Dalam sistem ini, Ad Network
+              berperan sebagai perantara antara advertiser dan publisher.
+            </p>
+            <p>
+              Salah satu layanan PPC yang banyak digunakan adalah Google
+              AdSense. Google AdSense memungkinkan pemilik website atau channel
+              YouTube memperoleh penghasilan dari iklan yang ditampilkan. Iklan
+              dapat berupa teks, gambar, maupun video yang disesuaikan dengan
+              konten website. Penghasilan diperoleh ketika pengunjung mengklik
+              atau melihat iklan sesuai jenis iklannya.
+            </p>
+          </div>
+        </article>
+
+        <!-- MATERI 9 -->
+        <article
+          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+        >
+          <h2 class="text-xl font-bold mb-2">
+            Pertemuan 9: Affiliate Marketing
+          </h2>
+          <h3 class="text-base font-bold mb-1 text-gray-800">
+            Affiliate Marketing
+          </h3>
+          <p class="text-sm text-gray-700 leading-relaxed">
+            Affiliate Marketing: Mendapat komisi (sistem Pay Per Sale, Lead,
+            atau Click) dengan mempromosikan link produk merchant tanpa stok
+            barang dan modal besar. Tahapannya: cari program (in-house atau
+            network), pelajari produk, daftar, lalu promosikan secara fokus agar
+            tidak memecah konsentrasi.
+          </p>
+        </article>
+
+        <!-- MATERI 10 -->
+        <article
+          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+        >
+          <h2 class="text-xl font-bold mb-2">Pertemuan 10: Toko Online</h2>
+          <h3 class="text-base font-bold mb-1 text-gray-800">Toko Online</h3>
+          <p class="text-sm text-gray-700 leading-relaxed">
+            Jual beli di internet tanpa tatap muka via web mandiri (CMS),
+            marketplace (aman pakai rekening bersama tapi rawan perang harga),
+            atau media sosial. Bisa dijalankan sebagai reseller (stok barang
+            sendiri, margin lebih besar) atau dropshipper (tanpa stok/packing,
+            cukup modal foto).
+          </p>
+        </article>
+
+        <!-- MATERI 11 -->
+        <article
+          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+        >
+          <h2 class="text-xl font-bold mb-2">Pertemuan 11: Social Media</h2>
+          <h3 class="text-base font-bold mb-1 text-gray-800">Social Media</h3>
+          <p class="text-sm text-gray-700 leading-relaxed">
+            Media interaksi cepat yang efektif untuk promosi jika dijalankan
+            secara natural (tidak seperti robot iklan). Mulai secara berurutan
+            dari Mendengarkan → Bergabung → Berpartisipasi → Membuat konten,
+            serta hindari spam promosi, respon lambat, dan beli follower.
+          </p>
+        </article>
+
+        <!-- MATERI 12 -->
+        <article
+          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+        >
+          <h2 class="text-xl font-bold mb-2">Pertemuan 12: Email Marketing</h2>
+          <h3 class="text-base font-bold mb-1 text-gray-800">
+            Email Marketing
+          </h3>
+          <p class="text-sm text-gray-700 leading-relaxed">
+            Pemasaran langsung via email yang hemat biaya dan terukur. Terdiri
+            dari email promosi, relasi, dan transaksi dengan pengiriman massal
+            (broadcast) atau otomatis (triggered). List pelanggan dikumpulkan
+            lewat hadiah/info gratis memakai metode Single/Double Opt-in serta
+            wajib menyediakan tombol Opt-out (unsubscribe).
+          </p>
+        </article>
+
+        <!-- MATERI 13 -->
+        <article
+          class="p-5 border-2 border-black bg-[#fcfbf9] shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]"
+        >
+          <h2 class="text-xl font-bold mb-2">Pertemuan 13: Landing Page</h2>
+          <p class="text-sm text-gray-700 leading-relaxed">
+            Halaman web khusus tempat pengunjung "mendarat" dari iklan/link yang
+            hanya punya satu tujuan spesifik (beda dengan homepage yang punya
+            banyak menu). Berfungsi mengumpulkan data (Lead Generation) atau
+            mendorong beli (Click-Through), wajib memuat headline, manfaat,
+            testimoni (social proof), trust element, serta tombol CTA (above &
+            below the fold), dan mudah dibuat memakai WordPress/Elementor.
           </p>
         </article>
       </div>
     </main>
+
     <!-- Script untuk membersihkan URL agar tetap terlihat julijul.my.id -->
     <script>
-      if (window.location.pathname.includes('blogs.html')) {
+      if (window.location.pathname.includes("blogs.html")) {
         // Mengubah tampilan URL di browser menjadi root domain, tetapi tetap memuat halaman blogs.html
-        window.history.replaceState({}, '', '/');
+        window.history.replaceState({}, "", "/");
       }
     </script>
-  </body>
-</html>
   </body>
 </html>
